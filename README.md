@@ -28,7 +28,7 @@ Obviously I am not omnicient :-) Help me fill these repository with your favorit
 - Cyprus
 - [Czechia](czechia.md) 
 - Denmark
-- Estonia
+- [Estonia](estonia.md)
 - [Finland](finland.md)
 - [France](france.md)
 - [Germany](germany.md)

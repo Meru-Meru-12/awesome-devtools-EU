@@ -65,6 +65,7 @@ Some tools listed here may have changed their headquarters locations.
 ## Security
 
 - [Bearer](https://www.bearer.com/) : Monitor sensitive data flows with static code analysis.
+- [FerrisKey](https://ferriskey.rs) : Open-source Identity & Access Management written in Rust: OIDC single sign-on, MFA and multi-tenant realms. #oss #selfhosted
 - [GitGuardian](https://www.gitguardian.com/) : Scan your source code to detect sensitive data in real-time.
 - [NoCert](https://nocert.io/) : Discover public and internal TLS certificates and receive expiry alerts. #cloud
 - [Prelude](https://prelude.so/): Developer-first SMS verification and OTP API

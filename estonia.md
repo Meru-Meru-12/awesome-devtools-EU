@@ -4,7 +4,7 @@ Curated list of developer-first tools orignally made in Estonia.
 Some tools listed here may have changed their headquarters locations.
 
 # Artificial Intelligence
-- [Name](link to website) : Short description #oss #selfhosted #cloud 
+- [ProPR](https://propr.dev/) : Apache-2.0 software factory for GitHub that runs coding agents in parallel with a Docker container and Git worktree per task, then opens pull requests for review. #oss #selfhosted #developer-tools
 
 # CMS
 - [Name](link to website) : Short description #oss #selfhosted #cloud 

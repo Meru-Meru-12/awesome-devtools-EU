@@ -19,6 +19,10 @@ Some tools listed here may have changed their headquarters locations.
 - [Murmure](https://www.murmure.app/): AI-Powered Speech-to-Text #oss
 - [Agent Standup](https://agent-standup.com): Watch your Claude Code, Codex and Mistral Vibe coding agents as a live team call: who is working, stuck, or waiting for you. #oss
 
+## CI/CD
+
+- [CI Router](https://ci-router.com/): Run GitHub Actions jobs faster and up to 50x cheaper on the best of 15+ compute providers, with a one-line `runs-on` change. #cloud
+
 ## CMS
 
 - [Strapi](https://strapi.io) : Leading Open-source headless CMS. #oss #selfhosted #cloud 

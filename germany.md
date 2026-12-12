@@ -42,6 +42,7 @@ Some tools listed here may have changed their headquarters locations.
 
 # Security
 - [TrustCaptcha](https://www.trustcomponent.com/en/products/captcha) : Invisible, cookie-free CAPTCHA and bot protection for websites and apps. #cloud
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) : EU-hosted cookie consent management with a banner, cookie scanning, consent records, and Google Consent Mode v2. #cloud
 
 
 

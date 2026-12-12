@@ -4,6 +4,9 @@ Curated list of developer-first tools orignally made in the United Kingdom.
 
 Some tools listed here may have changed their headquarters locations.
 
+# APIs
+- [AllRatesToday](https://allratestoday.com) : Exchange rate API with real-time rates and official central bank, tax and customs rates #cloud
+
 # Artificial Intelligence
 - [Eigent](https://www.eigent.ai/) : Open source cowork desktop application #oss
 

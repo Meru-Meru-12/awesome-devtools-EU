@@ -16,7 +16,9 @@ Some tools listed here may have changed their headquarters locations.
 - [DNS4EU](https://www.joindns4.eu/) : DNS4EU provides a protective, privacy-compliant, and resilient DNS service to strengthen digital sovereignty.
 
 # Developer Tools
+- [gmail-cli](https://github.com/nks-hub/gmail-cli) : Command-line client for Gmail and Google Calendar with JSON output for scripts, one standalone binary for Windows, macOS and Linux #oss
 - [Textida](https://textida.nks-hub.cz/en/) : Text editor for Windows, macOS and Linux that opens logs larger than RAM and shows JSON, XML and YAML as a tree #oss
+- [Texy Editor](https://github.com/nks-hub/texy-ts-editor) : Browser editor for the Texy markup language with a toolbar, client-side parser and live preview, TypeScript without jQuery #oss
 - [WebDev Console](https://github.com/nks-hub/webdev-console) : Local web development environment that manages Apache, PHP, MySQL or MariaDB, SSL certificates and Redis #oss #selfhosted
 
 # Documentation

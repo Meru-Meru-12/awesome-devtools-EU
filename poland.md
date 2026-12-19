@@ -18,6 +18,7 @@ Some tools listed here may have changed their headquarters locations.
 - [Buddy.Works](https://buddy.works/) : The agentic cloud for developers, with pipelines that build, test and deploy code, isolated Ubuntu sandboxes for AI agents, and versioned artifacts. #cloud
 - [CloudFerro](https://cloudferro.com/) : OpenStack-based public cloud with regions in Poland and Germany, including the CREODIAS platform for Earth observation data. #cloud
 - [Oktawave](https://www.oktawave.com/) : Public cloud with compute, storage and Kubernetes. #cloud
+- [PepeHost](https://pepehost.eu/en/) : Minecraft server hosting in Europe with servers in Germany, a Pterodactyl-based panel, plans from €0.99/week and a 7-day free test server. #cloud
 - [Spacelift](https://spacelift.io/) : Infrastructure as code orchestration platform for OpenTofu, Terraform, Pulumi, Ansible and Kubernetes workflows. #cloud #selfhosted
 
 # Documentation

@@ -21,7 +21,7 @@ Obviously I am not omnicient :-) Help me fill these repository with your favorit
 
 
 ### Countries
-- Austria
+- [Austria](austria.md)
 - Belgium
 - Bulgaria
 - Croatia

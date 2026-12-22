@@ -15,6 +15,9 @@ Some tools listed here may have changed their headquarters locations.
 # Deployment Hosting
 - [NoctHost](https://nocthost.com/) : Hourly-billed cloud, GPU and bare metal servers on Hetzner, Vultr, DigitalOcean, Linode, OVHcloud and Cherry Servers from one account, with a REST API, Terraform/OpenTofu provider, GitHub Action and MCP server. #cloud #developer-tools
 
+# Developer Tools
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) : Inspect and download the WGSL shaders for a cloud renderer and compare frame times with and without lightning. Contains flashes. #oss
+
 # Documentation
 - [Name](link to website) : Short description #oss #selfhosted #cloud 
 

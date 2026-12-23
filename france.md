@@ -18,6 +18,7 @@ Some tools listed here may have changed their headquarters locations.
 - [PyannoteAI](https://www.pyannote.ai/): Speaker Intelligence Platform for developers
 - [Murmure](https://www.murmure.app/): AI-Powered Speech-to-Text #oss
 - [Agent Standup](https://agent-standup.com): Watch your Claude Code, Codex and Mistral Vibe coding agents as a live team call: who is working, stuck, or waiting for you. #oss
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk): Instrument model calls in Python and verify the resulting measurement records. #oss
 
 ## CI/CD
 

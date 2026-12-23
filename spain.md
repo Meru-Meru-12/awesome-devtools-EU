@@ -5,6 +5,7 @@ Some tools listed here may have changed their headquarters locations.
 
 # Artificial Intelligence
 - [Iteration Layer](https://iterationlayer.com) : Composable content processing APIs for document extraction, image transformation, and image, document & sheet generation. #cloud 
+- [Olivares AI](https://olivares.ai) : Linux server that runs Claude Code, Codex and other coding agents for a team, from a browser. #oss #selfhosted
 
 # CMS
 - [Name](link to website) : Short description #oss #selfhosted #cloud 

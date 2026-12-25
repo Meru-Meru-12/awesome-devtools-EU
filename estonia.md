@@ -15,6 +15,9 @@ Some tools listed here may have changed their headquarters locations.
 # Deployment Hosting
 - [NoctHost](https://nocthost.com/) : Hourly-billed cloud, GPU and bare metal servers on Hetzner, Vultr, DigitalOcean, Linode, OVHcloud and Cherry Servers from one account, with a REST API, Terraform/OpenTofu provider, GitHub Action and MCP server. #cloud #developer-tools
 
+# Developer Tools
+- [pbx-g711-wav](https://github.com/Siim/pbx-g711-wav) : TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV files for phone systems such as 3CX, FreePBX and Asterisk, in browsers and Node #oss
+
 # Documentation
 - [Name](link to website) : Short description #oss #selfhosted #cloud 
 

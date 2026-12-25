@@ -73,3 +73,7 @@ Some tools listed here may have changed their headquarters locations.
 - [GitGuardian](https://www.gitguardian.com/) : Scan your source code to detect sensitive data in real-time.
 - [NoCert](https://nocert.io/) : Discover public and internal TLS certificates and receive expiry alerts. #cloud
 - [Prelude](https://prelude.so/): Developer-first SMS verification and OTP API
+
+## Utilities
+
+- [Coldwast systemd service generator](https://coldwa.st/systemd-service-generator) : Build a systemd .service unit from a form (ExecStart, User, Restart, EnvironmentFile, hardening) with an explanation of each directive. Free, runs in the browser, no account.

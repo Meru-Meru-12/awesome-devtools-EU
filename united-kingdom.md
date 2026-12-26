@@ -18,6 +18,7 @@ Some tools listed here may have changed their headquarters locations.
 
 # Deployment Hosting
 - [Tridah](https://tridah.cloud/) : All-in-one organizational platform with integrated business tools #oss #cloud 
+- [Apidly Cloud](https://apidly.com/) : Managed GPU servers for AI, billed by the second, with an API, CLI and MCP server #cloud
 
 # Documentation
 - [Name](link to website) : Short description #oss #selfhosted #cloud 

@@ -49,6 +49,7 @@ Obviously I am not omnicient :-) Help me fill these repository with your favorit
 - [Slovakia](slovakia.md)
 - [Slovenia](slovenia.md)
 - [Sweden](sweden.md)
+- [Switzerland](switzerland.md)
 
 
 

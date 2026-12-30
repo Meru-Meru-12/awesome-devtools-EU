@@ -27,7 +27,7 @@ Obviously I am not omnicient :-) Help me fill these repository with your favorit
 - Croatia
 - Cyprus
 - [Czechia](czechia.md) 
-- Denmark
+- [Denmark](denmark.md)
 - [Estonia](estonia.md)
 - [Finland](finland.md)
 - [France](france.md)

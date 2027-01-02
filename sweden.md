@@ -4,6 +4,7 @@ Curated list of developer-first tools orignally made in Sweden.
 Some tools listed here may have changed their headquarters locations.
 
 # Artificial Intelligence
+- [Artificial Persona](https://artificialpersona.org) : One shared memory, drive, `AGENTS.md` instructions, `SKILL.md` skills, and MCP connections across AI apps with isolated personas (made in Stockholm). #oss #selfhosted #cloud
 - [Name](link to website) : Short description #oss #selfhosted #cloud 
 
 # CMS
